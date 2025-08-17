@@ -1,0 +1,14 @@
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\bin\Debug\net8.0\ListsProject.exe
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\bin\Debug\net8.0\ListsProject.deps.json
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\bin\Debug\net8.0\ListsProject.runtimeconfig.json
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\bin\Debug\net8.0\ListsProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\bin\Debug\net8.0\ListsProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\ListsProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\ListsProject.AssemblyInfoInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\ListsProject.AssemblyInfo.cs
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\ListsProject.csproj.CoreCompileInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\ListsProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\refint\ListsProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\ListsProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\ListsProject.genruntimeconfig.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ListsProject\ListsProject\obj\Debug\net8.0\ref\ListsProject.dll

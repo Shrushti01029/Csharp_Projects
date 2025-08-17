@@ -1,0 +1,14 @@
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\bin\Debug\net8.0\LoopsProject.exe
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\bin\Debug\net8.0\LoopsProject.deps.json
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\bin\Debug\net8.0\LoopsProject.runtimeconfig.json
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\bin\Debug\net8.0\LoopsProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\bin\Debug\net8.0\LoopsProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\LoopsProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\LoopsProject.AssemblyInfoInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\LoopsProject.AssemblyInfo.cs
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\LoopsProject.csproj.CoreCompileInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\LoopsProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\refint\LoopsProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\LoopsProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\LoopsProject.genruntimeconfig.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\LoopsProject\LoopsProject\obj\Debug\net8.0\ref\LoopsProject.dll

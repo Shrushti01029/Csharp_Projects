@@ -1,0 +1,14 @@
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\bin\Debug\net8.0\GradeSystemProject.exe
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\bin\Debug\net8.0\GradeSystemProject.deps.json
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\bin\Debug\net8.0\GradeSystemProject.runtimeconfig.json
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\bin\Debug\net8.0\GradeSystemProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\bin\Debug\net8.0\GradeSystemProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\GradeSystemProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\GradeSystemProject.AssemblyInfoInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\GradeSystemProject.AssemblyInfo.cs
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\GradeSystemProject.csproj.CoreCompileInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\GradeSystemProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\refint\GradeSystemProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\GradeSystemProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\GradeSystemProject.genruntimeconfig.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\GradeSystemProject\GradeSystemProject\obj\Debug\net8.0\ref\GradeSystemProject.dll

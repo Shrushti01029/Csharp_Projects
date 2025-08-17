@@ -1,0 +1,14 @@
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\bin\Debug\net8.0\StudentSystemProject.exe
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\bin\Debug\net8.0\StudentSystemProject.deps.json
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\bin\Debug\net8.0\StudentSystemProject.runtimeconfig.json
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\bin\Debug\net8.0\StudentSystemProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\bin\Debug\net8.0\StudentSystemProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\StudentSystemProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\StudentSystemProject.AssemblyInfoInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\StudentSystemProject.AssemblyInfo.cs
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\StudentSystemProject.csproj.CoreCompileInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\StudentSystemProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\refint\StudentSystemProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\StudentSystemProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\StudentSystemProject.genruntimeconfig.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentSystemProject\StudentSystemProject\obj\Debug\net8.0\ref\StudentSystemProject.dll

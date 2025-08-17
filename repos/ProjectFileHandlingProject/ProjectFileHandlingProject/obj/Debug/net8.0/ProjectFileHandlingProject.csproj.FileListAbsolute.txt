@@ -1,0 +1,14 @@
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\bin\Debug\net8.0\ProjectFileHandlingProject.exe
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\bin\Debug\net8.0\ProjectFileHandlingProject.deps.json
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\bin\Debug\net8.0\ProjectFileHandlingProject.runtimeconfig.json
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\bin\Debug\net8.0\ProjectFileHandlingProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\bin\Debug\net8.0\ProjectFileHandlingProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\ProjectFileHandlingProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\ProjectFileHandlingProject.AssemblyInfoInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\ProjectFileHandlingProject.AssemblyInfo.cs
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\ProjectFileHandlingProject.csproj.CoreCompileInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\ProjectFileHandlingProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\refint\ProjectFileHandlingProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\ProjectFileHandlingProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\ProjectFileHandlingProject.genruntimeconfig.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ProjectFileHandlingProject\ProjectFileHandlingProject\obj\Debug\net8.0\ref\ProjectFileHandlingProject.dll

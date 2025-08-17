@@ -1,0 +1,14 @@
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\bin\Debug\net8.0\ShortListProject.exe
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\bin\Debug\net8.0\ShortListProject.deps.json
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\bin\Debug\net8.0\ShortListProject.runtimeconfig.json
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\bin\Debug\net8.0\ShortListProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\bin\Debug\net8.0\ShortListProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\ShortListProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\ShortListProject.AssemblyInfoInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\ShortListProject.AssemblyInfo.cs
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\ShortListProject.csproj.CoreCompileInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\ShortListProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\refint\ShortListProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\ShortListProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\ShortListProject.genruntimeconfig.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\ShortListProject\ShortListProject\obj\Debug\net8.0\ref\ShortListProject.dll

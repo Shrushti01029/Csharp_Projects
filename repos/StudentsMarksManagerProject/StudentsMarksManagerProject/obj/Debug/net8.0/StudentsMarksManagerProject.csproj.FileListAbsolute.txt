@@ -1,0 +1,14 @@
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\bin\Debug\net8.0\StudentsMarksManagerProject.exe
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\bin\Debug\net8.0\StudentsMarksManagerProject.deps.json
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\bin\Debug\net8.0\StudentsMarksManagerProject.runtimeconfig.json
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\bin\Debug\net8.0\StudentsMarksManagerProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\bin\Debug\net8.0\StudentsMarksManagerProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\StudentsMarksManagerProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\StudentsMarksManagerProject.AssemblyInfoInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\StudentsMarksManagerProject.AssemblyInfo.cs
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\StudentsMarksManagerProject.csproj.CoreCompileInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\StudentsMarksManagerProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\refint\StudentsMarksManagerProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\StudentsMarksManagerProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\StudentsMarksManagerProject.genruntimeconfig.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\StudentsMarksManagerProject\StudentsMarksManagerProject\obj\Debug\net8.0\ref\StudentsMarksManagerProject.dll

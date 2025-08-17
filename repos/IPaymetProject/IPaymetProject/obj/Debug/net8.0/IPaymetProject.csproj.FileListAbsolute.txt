@@ -1,0 +1,14 @@
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\bin\Debug\net8.0\IPaymetProject.exe
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\bin\Debug\net8.0\IPaymetProject.deps.json
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\bin\Debug\net8.0\IPaymetProject.runtimeconfig.json
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\bin\Debug\net8.0\IPaymetProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\bin\Debug\net8.0\IPaymetProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\IPaymetProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\IPaymetProject.AssemblyInfoInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\IPaymetProject.AssemblyInfo.cs
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\IPaymetProject.csproj.CoreCompileInputs.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\IPaymetProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\refint\IPaymetProject.dll
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\IPaymetProject.pdb
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\IPaymetProject.genruntimeconfig.cache
+C:\Users\SHRUSHTI JADHAV\source\repos\IPaymetProject\IPaymetProject\obj\Debug\net8.0\ref\IPaymetProject.dll
